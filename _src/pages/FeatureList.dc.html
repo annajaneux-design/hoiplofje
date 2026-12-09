@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Feature list (single source for all feature links)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+.fl-mi:hover{background:#FDE8D0}
+</style>
+</helmet>
+<div style="font-family:Roboto,system-ui,sans-serif;color:#14213E;line-height:1.5">
+
+  <sc-if value="{{isHub}}" hint-placeholder-val="{{ true }}">
+    <sc-for list="{{groups}}" as="g" hint-placeholder-count="3">
+      <div style="margin-bottom:48px">
+        <h2 style="margin:0;font-size:14px;font-family:Roboto,sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5A6478">{{g.title}}</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));gap:16px;margin-top:16px">
+          <sc-for list="{{g.items}}" as="f" hint-placeholder-count="4">
+            <a href="{{f.href}}" style="background:{{f.bg}};border-radius:22px;padding:24px;display:flex;gap:18px;align-items:flex-start">
+              <sc-if value="{{f.image}}" hint-placeholder-val="{{ false }}"><img src="{{f.image}}" alt="" style="width:80px;flex:none;align-self:center"></sc-if>
+              <span style="display:block;min-width:0">
+                <span style="width:40px;height:40px;border-radius:12px;background:#FFFFFF;color:#9A4A00;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{f.icon}}"></path></svg></span>
+                <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:21px;line-height:1.15;margin-top:14px">{{f.name}}</span>
+                <span style="display:block;color:#5A6478;margin-top:6px;font-size:15px">{{f.short}}</span>
+                <span style="display:block;color:#9A4A00;font-weight:700;margin-top:14px;font-size:15px">Explore →</span>
+              </span>
+            </a>
+          </sc-for>
+        </div>
+      </div>
+    </sc-for>
+  </sc-if>
+
+  <sc-if value="{{isGrouped}}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;flex-direction:column;gap:44px">
+      <sc-for list="{{groups}}" as="g" hint-placeholder-count="3">
+        <div>
+          <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px">
+            <h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;line-height:1.15">{{g.title}}</h3>
+            <p style="margin:0;color:#5A6478;font-size:16px">{{g.intro}}</p>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:16px;margin-top:18px">
+            <sc-for list="{{g.items}}" as="f" hint-placeholder-count="4">
+              <a href="{{f.href}}" style="border:1px solid #E2E2E2;background:#FFFFFF;border-radius:20px;padding:22px;display:block">
+                <span style="width:40px;height:40px;border-radius:12px;background:#FDE8D0;color:#9A4A00;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{f.icon}}"></path></svg></span>
+                <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px;line-height:1.15;margin-top:14px">{{f.name}}</span>
+                <span style="display:block;color:#5A6478;margin-top:6px;font-size:15px">{{f.short}}</span>
+              </a>
+            </sc-for>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{isCards}}" hint-placeholder-val="{{ false }}">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));gap:16px">
+      <sc-for list="{{items}}" as="f" hint-placeholder-count="4">
+        <a href="{{f.href}}" style="border:1px solid #E2E2E2;background:#FFFFFF;border-radius:20px;padding:24px;display:block">
+          <span style="width:40px;height:40px;border-radius:12px;background:#FDE8D0;color:#9A4A00;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{f.icon}}"></path></svg></span>
+          <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;line-height:1.15;margin-top:14px">{{f.name}}</span>
+          <span style="display:block;color:#5A6478;margin-top:6px;font-size:15px">{{f.short}}</span>
+          <span style="display:block;color:#9A4A00;font-weight:700;margin-top:14px">Explore →</span>
+        </a>
+      </sc-for>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{isLinks}}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;flex-direction:column;gap:8px;font-size:15px">
+      <sc-for list="{{items}}" as="f" hint-placeholder-count="4">
+        <a href="{{f.href}}" style="color:#B9C0D4">{{f.footer}}</a>
+      </sc-for>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{isMenu}}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;flex-direction:column;gap:4px">
+      <sc-for list="{{items}}" as="f" hint-placeholder-count="4">
+        <sc-if value="{{f.isCurrent}}" hint-placeholder-val="{{ false }}">
+          <a class="fl-mi" href="{{f.href}}" aria-current="page" style="display:flex;gap:12px;padding:12px;border-radius:14px;background:#FDE8D0"><span style="flex:none;width:40px;height:40px;border-radius:12px;background:#F57E00;color:#FFFFFF;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{f.icon}}"></path></svg></span><span><span style="display:block;font-weight:700;font-size:15px">{{f.name}}</span><span style="display:block;font-size:13px;color:#5A6478;margin-top:2px">{{f.sub}}</span></span></a>
+        </sc-if>
+        <sc-if value="{{f.notCurrent}}" hint-placeholder-val="{{ true }}">
+          <a class="fl-mi" href="{{f.href}}" style="display:flex;gap:12px;padding:12px;border-radius:14px"><span style="flex:none;width:40px;height:40px;border-radius:12px;background:#F5F5F5;color:#14213E;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{f.icon}}"></path></svg></span><span><span style="display:block;font-weight:700;font-size:15px">{{f.name}}</span><span style="display:block;font-size:13px;color:#5A6478;margin-top:2px">{{f.sub}}</span></span></a>
+        </sc-if>
+      </sc-for>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{isMobile}}" hint-placeholder-val="{{ false }}">
+    <div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:8px;color:#FFFFFF">
+      <sc-for list="{{items}}" as="f" hint-placeholder-count="4">
+        <a href="{{f.href}}" style="background:{{f.pill}};border-radius:12px;padding:11px 12px;font-size:14px;font-weight:500">{{f.footer}}</a>
+      </sc-for>
+    </div>
+  </sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"variant":{"editor":"enum","options":["hub","grouped","cards","links","menu","mobile"],"default":"hub"},"group":{"editor":"enum","options":["all","learn","practice","goals"],"default":"all"},"ids":{"editor":"text","default":""},"current":{"editor":"text","default":""},"$preview":{"width":1200,"height":1100}}'>
+class Component extends DCLogic {
+  renderVals() {
+    // ONE list for the whole site: the hub, the mega-menu, the mobile menu,
+    // the footer and every "Keep going" block read from here.
+    // Edit a name, line or link once and every page follows.
+    const F = [
+      { id: 'lessons', group: 'learn', href: 'Lessons.dc.html', url: '/features/dutch-lessons', name: 'Dutch lessons A0–B1', footer: 'Dutch lessons', sub: 'Step-by-step, grammar first', short: 'One grammar point per lesson, explained first, then practised.', icon: 'M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5zM22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5z' },
+      { id: 'grammar', group: 'learn', href: 'Grammar.dc.html', url: '/features/dutch-grammar', name: 'Dutch grammar guide', footer: 'Grammar guide', sub: 'De/het, word order, verbs', short: 'Searchable rules, examples and the most common mistake.', icon: 'M18 11a7 7 0 1 1-14 0 7 7 0 0 1 14 0zM20 20l-3.5-3.5' },
+      { id: 'ask', group: 'learn', href: 'AskPlofje.dc.html', url: '/features/ai-dutch-tutor', name: 'Ask Plofje, AI tutor', footer: 'Ask Plofje', sub: 'Answers at your level', short: 'Ask any grammar question, get an answer at your level.', icon: 'M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z' },
+      { id: 'level', group: 'learn', href: 'LevelTest.dc.html', url: '/features/dutch-level-test', name: 'Dutch level test', footer: 'Level test', sub: 'Find your level in 15 min', short: '15 questions across five skills, about 10 to 15 minutes.', icon: 'M4 20V10M10 20V4M16 20v-7M22 20H2' },
+      { id: 'reading', group: 'practice', href: 'Reading.dc.html', url: '/features/dutch-reading-practice', name: 'Reading practice', footer: 'Reading', sub: 'Stories at your level', short: 'Stories at your level. Tap any word to save it.', icon: 'M4 4h16v16H4zM8 9h8M8 13h8M8 17h5' },
+      { id: 'listening', group: 'practice', href: 'Listening.dc.html', url: '/features/dutch-listening-practice', name: 'Listening practice', footer: 'Listening', sub: 'Real dialogues, real speed', short: 'Natural dialogues at real speed, with transcripts.', icon: 'M3 14v-2a9 9 0 0 1 18 0v2M3 14h3v6H3zM18 14h3v6h-3z' },
+      { id: 'writing', group: 'practice', href: 'Writing.dc.html', url: '/features/dutch-writing-practice', name: 'Writing practice', footer: 'Writing', sub: 'Feedback on every reply', short: 'Reply to real situations, get feedback on tone.', icon: 'M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z' },
+      { id: 'speaking', group: 'practice', href: 'FeaturePage.dc.html', url: '/features/dutch-speaking-practice', name: 'Speaking practice', footer: 'Speaking', sub: 'Talk, get instant feedback', short: 'Record your answer, then get instant feedback.', icon: 'M9 6a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0M12 18v3' },
+      { id: 'vocabulary', group: 'practice', href: 'Vocabulary.dc.html', url: '/features/dutch-vocabulary', name: 'Dutch vocabulary', footer: 'Vocabulary', sub: 'Spaced repetition reviews', short: 'Save words and review them at the right moment.', icon: 'M4 4h12l4 4v12H4zM8 12h8M8 16h5' },
+      { id: 'inburgering', group: 'goals', href: 'Inburgering.dc.html', url: '/inburgering-exam-prep', name: 'Inburgering exam prep', footer: 'Inburgering exam prep', sub: 'A2 and B1 tracks', short: 'A2 and B1 tracks: grammar plus all four exam skills.', icon: 'M22 10 12 5 2 10l10 5zM6 12v5c3 2 9 2 12 0v-5', image: '/_blob/0f55809fa2029995bade14a4895d9ee7' },
+      { id: 'daily', group: 'goals', href: 'DailyPlan.dc.html', url: '/features/daily-dutch-practice', name: 'Daily plan & streaks', footer: 'Daily plan', sub: '5 to 30 minutes a day', short: 'Choose 5, 10, 15 or 30 minutes. Plofje picks what to practise.', icon: 'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0zM12 7v5l3 2' },
+      { id: 'friends', group: 'goals', href: 'Friends.dc.html', url: '/features/learn-dutch-with-friends', name: 'Friends & challenges', footer: 'Friends & challenges', sub: 'Learn together, stay motivated', short: "See each other's streaks and join shared challenges.", icon: 'M12.5 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zM2 20a7 7 0 0 1 14 0M16 4.5a3.5 3.5 0 0 1 0 7M22 20a7 7 0 0 0-4-6.3' }
+    ];
+    const titles = { learn: 'Learn', practice: 'Skills practice', goals: 'Your goals' };
+    const intros = { learn: 'Understand how Dutch works, one step at a time.', practice: 'Reading, listening, writing and speaking, plus the words to use them.', goals: 'Stay on track for the exam and keep the habit going.' };
+    const variant = this.props.variant ?? 'hub';
+    const group = this.props.group ?? 'all';
+    const current = this.props.current ?? '';
+    const ids = (this.props.ids ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+    const decorate = (f) => ({
+      ...f,
+      image: f.image ?? '',
+      isCurrent: f.id === current,
+      notCurrent: f.id !== current,
+      bg: f.image ? '#FDE8D0' : '#F5F5F5',
+      pill: f.id === current ? '#F57E00' : '#22335B'
+    });
+    let items = F;
+    if (ids.length) items = ids.map((id) => F.find((f) => f.id === id)).filter(Boolean);
+    else if (group !== 'all') items = F.filter((f) => f.group === group);
+    if (!ids.length && variant === 'cards' && current) items = items.filter((f) => f.id !== current);
+    items = items.map(decorate);
+    const groupIds = group === 'all' ? ['learn', 'practice', 'goals'] : [group];
+    const groups = groupIds.map((g) => ({ title: titles[g], intro: intros[g], items: F.filter((f) => f.group === g).map(decorate) }));
+    return {
+      items, groups,
+      isHub: variant === 'hub', isGrouped: variant === 'grouped', isCards: variant === 'cards', isLinks: variant === 'links',
+      isMenu: variant === 'menu', isMobile: variant === 'mobile'
+    };
+  }
+}
+</script>
+</body>
+</html>

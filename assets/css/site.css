@@ -1,0 +1,77 @@
+/* Hoi Plofje marketing site: shared styles. Page sections keep their own inline styles from the design canvas. */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;color:#14213E;background:#FFFFFF;line-height:1.5}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Space Grotesk',Roboto,sans-serif;margin:0;line-height:1.1}
+p{margin:0}
+img{max-width:100%;height:auto}
+summary{list-style-position:outside}
+:focus-visible{outline:3px solid #F57E00;outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:8px;background:#F57E00;color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;z-index:100}
+.skip:focus{left:16px}
+
+/* Header */
+.site-header{background:#14213E;color:#FFFFFF;position:relative;z-index:50}
+.site-nav{max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#FFFFFF}
+.brand img{width:40px;height:40px;border-radius:50%}
+.menu{display:flex;align-items:center;gap:6px;font-size:15px;font-weight:500}
+.nav-link{display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:999px;color:#FFFFFF}
+.nav-link:hover,.nav-link[aria-current="page"],.nav-link.is-active{background:#22335B}
+.btn-cta{margin-left:6px;background:#F57E00;color:#FFFFFF;padding:11px 20px;border-radius:999px;font-weight:600;white-space:nowrap}
+.btn-cta:hover{background:#E06F00}
+.menu-btn{display:none;background:transparent;border:2px solid #2E3E63;color:#FFFFFF;border-radius:999px;padding:9px 14px;font:600 15px Roboto,sans-serif;align-items:center;gap:8px;cursor:pointer;min-height:44px}
+.has-mega{position:relative}
+.mega{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);width:min(980px,92vw);background:#FFFFFF;color:#14213E;border-radius:24px;box-shadow:0 24px 60px rgba(20,33,62,.28);padding:24px}
+.has-mega:hover .mega,.has-mega:focus-within .mega{display:block}
+.has-mega::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px}
+.mega-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.mega-title{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5A6478;padding:0 12px 8px}
+.mega-item{display:flex;gap:12px;padding:10px 12px;border-radius:14px}
+.mega-item:hover{background:#FDE8D0}
+.mega-icon{flex:none;width:40px;height:40px;border-radius:12px;background:#F5F5F5;color:#14213E;display:flex;align-items:center;justify-content:center}
+.mega-item.is-current{background:#FDE8D0}
+.mega-item.is-current .mega-icon{background:#F57E00;color:#FFFFFF}
+.mega-name{display:block;font-weight:700;font-size:15px}
+.mega-sub{display:block;font-size:13px;color:#5A6478;margin-top:2px}
+.mega-all{display:inline-block;margin:16px 12px 0;font-weight:700;color:#9A4A00}
+@media (max-width:1000px){
+  .menu-btn{display:inline-flex}
+  .menu{display:none;position:absolute;left:0;right:0;top:100%;background:#14213E;flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 24px;border-top:1px solid #2E3E63;max-height:calc(100vh - 72px);overflow-y:auto}
+  .menu.is-open{display:flex}
+  .nav-link{padding:14px 4px;border-radius:0;border-bottom:1px solid #2E3E63;font-size:18px;font-weight:600}
+  .nav-link:hover,.nav-link[aria-current="page"],.nav-link.is-active{background:transparent;color:#FFD9A8}
+  .has-mega::after{display:none}
+  .mega{display:block;position:static;transform:none;width:auto;background:#1C2C4F;color:#FFFFFF;box-shadow:none;border-radius:18px;padding:16px;margin:8px 0 4px}
+  .mega-grid{grid-template-columns:1fr;gap:14px}
+  .mega-title{color:#B9C0D4;padding:0 0 8px}
+  .mega-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .mega-item{background:#22335B;padding:11px 12px;border-radius:12px}
+  .mega-item:hover{background:#2E3E63}
+  .mega-item.is-current{background:#F57E00}
+  .mega-icon,.mega-sub{display:none}
+  .mega-name{font-weight:500;font-size:14px}
+  .mega-all{color:#FFD9A8;margin:14px 0 0}
+  .btn-cta{margin:18px 0 0;text-align:center;padding:15px 20px;font-size:16px}
+}
+
+/* Footer */
+.site-footer a:hover{color:#FFFFFF;text-decoration:underline}
+.linklike{background:none;border:0;padding:0;font:inherit;color:#B9C0D4;cursor:pointer;text-align:left}
+.linklike:hover{color:#FFFFFF;text-decoration:underline}
+
+/* FAQ disclosure */
+details>summary{cursor:pointer}
+
+/* Home hero demo card: stack it under Plofje on small screens */
+@media (max-width:640px){
+  .home-hero-art{flex-direction:column;align-items:center}
+  .home-hero-art .hero-plofje{margin-right:0 !important;width:200px !important}
+  .home-hero-art .hero-demo{position:relative !important;right:auto !important;bottom:auto !important;width:100% !important;max-width:340px;margin-top:-20px}
+  .hide-sm{display:none !important}
+}
+@media (max-width:600px){
+  h1{font-size:2.3rem !important}
+  h2{font-size:30px !important}
+}
