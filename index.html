@@ -1,13 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8SWTMY1WWH"></script>
+  <!-- Google Analytics: only loads after the visitor accepts in the cookie banner -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-8SWTMY1WWH');
+    (function(){
+      var GA_ID = 'G-8SWTMY1WWH', loaded = false;
+      function readChoice(){
+        try {
+          var s = JSON.parse(localStorage.getItem('hp_consent') || 'null');
+          if (s && (Date.now() - s.t) < 365 * 864e5) return s.v;
+        } catch (e) {}
+        return null;
+      }
+      function loadGA(){
+        if (loaded) return; loaded = true;
+        gtag('consent', 'default', {analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'});
+        var s = document.createElement('script');
+        s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', GA_ID);
+      }
+      window.hpConsent = {
+        GA_ID: GA_ID, read: readChoice, loadGA: loadGA,
+        save: function(v){ try { localStorage.setItem('hp_consent', JSON.stringify({v: v, t: Date.now()})); } catch (e) {} }
+      };
+      if (readChoice() === 'granted') loadGA();
+    })();
   </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -880,6 +901,7 @@ header.site.nav-tight .nav-link{display:none;}
   <h3>Information collected automatically</h3>
   <ul>
     <li><strong>Progress and activity:</strong> which lessons and exercises you complete, your streaks, your vocabulary review schedule, and when you use the app.</li>
+    <li><strong>Website visits:</strong> if you accept analytics cookies on hoiplofje.nl, Google Analytics collects which pages you visit, how you got there, and general device and location information (country or city, never your precise location).</li>
     <li><strong>Technical data:</strong> device type, operating system, browser, app version, IP address, language settings, and error logs. We use this to keep the app working and secure.</li>
     <li><strong>Session recordings:</strong> our app platform, Base44, records how people use the app, such as the screens you visit, where you tap or click, and how you scroll. We use these recordings to find bugs and improve the app. We only record your sessions if you say yes in our cookie banner. Everything you type is hidden and replaced with asterisks (*), so we can't see your answers, messages, or passwords. Sound is never recorded.</li>
   </ul>
@@ -898,6 +920,7 @@ header.site.nav-tight .nav-link{display:none;}
       <tr><td>Fix bugs, prevent abuse, and keep the app secure</td><td>Our legitimate interest in a safe, working app</td></tr>
       <tr><td>Watch session recordings to understand where people get stuck</td><td>Your consent, given in the cookie banner. You can withdraw it at any time.</td></tr>
       <tr><td>Improve lessons and exercises, using combined statistics where possible</td><td>Our legitimate interest in making the app better</td></tr>
+      <tr><td>Measure visits to this website with Google Analytics</td><td>Your consent, given in the cookie banner. You can withdraw it at any time.</td></tr>
       <tr><td>Meet legal obligations</td><td>Legal obligation</td></tr>
     </tbody>
   </table>
@@ -911,7 +934,7 @@ header.site.nav-tight .nav-link{display:none;}
   <h2 id="pp-share">5. Who we share your information with</h2>
   <p>We never sell your personal data. We share it only with:</p>
   <ul>
-    <li><strong>Service providers that run the app for us:</strong> hosting, database, file storage (including your voice recordings), sign-in and session recordings (Base44), AI model and speech-to-text providers for the coach and feedback, and our email provider. They may only use your data to provide their service to us, under a data processing agreement.</li>
+    <li><strong>Service providers that run the app for us:</strong> hosting, database, file storage (including your voice recordings), sign-in and session recordings (Base44), AI model and speech-to-text providers for the coach and feedback, our email provider, and Google Analytics for this website (only if you accept analytics cookies). They may only use your data to provide their service to us, under a data processing agreement.</li>
     <li><strong>App stores:</strong> if you use our Android or iOS app, Google and Apple process some data under their own privacy policies.</li>
     <li><strong>Your friends in the app:</strong> people you add as friends can see your display name and your progress in shared challenges. They can't see your chats with your coach, your written answers or your recordings.</li>
     <li><strong>Authorities:</strong> if the law requires it, or to protect the rights and safety of our users or others.</li>
@@ -952,7 +975,7 @@ header.site.nav-tight .nav-link{display:none;}
   <p>To use any of these rights, email <a href="mailto:support@hoiplofje.nl">support@hoiplofje.nl</a>. We'll reply within one month. If you're unhappy with how we handle your data, you can also complain to the Dutch Data Protection Authority, the <a href="https://autoriteitpersoonsgegevens.nl" rel="noopener">Autoriteit Persoonsgegevens</a>.</p>
 
   <h2 id="pp-cookies">10. Cookies and local storage</h2>
-  <p>Cookies and local storage are small files saved on your device. We use two kinds:</p>
+  <p>Cookies and local storage are small files saved on your device. In the app (app.hoiplofje.nl) we use two kinds:</p>
   <div class="table-wrap">
   <table>
     <thead><tr><th>Type</th><th>What it does</th><th>Do we ask first?</th></tr></thead>
@@ -963,7 +986,8 @@ header.site.nav-tight .nav-link{display:none;}
   </table>
   </div>
   <p>The first time you open the app, we ask for your choice. You can accept all cookies, reject all cookies except the necessary ones, or choose for yourself. Saying no doesn't limit what you can do in the app. You can change your mind at any time: open <em>My profile</em> and tap <em>Cookie settings</em> at the bottom of the page. We ask you again every 12 months, or sooner if we change the cookies we use.</p>
-  <p>This website (hoiplofje.nl) doesn't use cookies. We don't use advertising or cross-site tracking cookies anywhere.</p>
+  <p><strong>On this website (hoiplofje.nl)</strong> we'd like to use Google Analytics to count visits and see which pages help people most. Google Analytics sets cookies, so we only switch it on if you choose "Accept" in our cookie banner. If you choose "Reject", or don't choose, no analytics cookies are set. Your choice is saved in your browser's local storage so we don't ask on every visit. You can change it anytime with <strong>Cookie settings</strong> at the bottom of the page. We ask again every 12 months.</p>
+  <p>We don't use advertising or cross-site tracking cookies anywhere.</p>
 
   <h2 id="pp-children">11. Children</h2>
   <p>Hoi Plofje is made for adults. You must be at least 16 years old to create an account. We don't knowingly collect data from children under 16. If you think a child has created an account, email us and we'll delete it.</p>
@@ -988,6 +1012,7 @@ header.site.nav-tight .nav-link{display:none;}
       <a href="mailto:support@hoiplofje.nl">Contact</a>
       <a class="ext" href="https://forms.gle/RcMzjmdaLTMqRgCD9" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Feedback<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
       <a href="#privacy">Privacy</a>
+      <a href="#cookie-settings" id="hp-cookie-settings">Cookie settings</a>
     </div>
   </div>
   <div class="wrap">
@@ -1159,6 +1184,63 @@ header.site.nav-tight .nav-link{display:none;}
   var rt; window.addEventListener('resize', function(){ clearTimeout(rt); rt=setTimeout(fit,100); });
   if(document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
   apply(detect());
+})();
+</script>
+<div id="hp-cb" role="dialog" aria-modal="false" aria-labelledby="hp-cb-title" aria-describedby="hp-cb-text" hidden>
+  <div class="hp-cb-card">
+    <div class="hp-cb-copy">
+      <h2 id="hp-cb-title">Cookies? Only if you say yes.</h2>
+      <p id="hp-cb-text">We'd like to use Google Analytics to see which pages help people most. It sets cookies, so it only switches on if you accept. <a href="#privacy">Privacy policy</a></p>
+    </div>
+    <div class="hp-cb-actions">
+      <button type="button" id="hp-cb-reject">Reject</button>
+      <button type="button" id="hp-cb-accept">Accept</button>
+    </div>
+  </div>
+</div>
+<style>
+#hp-cb{position:fixed;left:0;right:0;bottom:0;z-index:9999;padding:16px;font-family:Roboto,system-ui,sans-serif;color:#14213E;line-height:1.5}
+#hp-cb[hidden]{display:none}
+#hp-cb .hp-cb-card{max-width:960px;margin:0 auto;background:#fff;border:1px solid #E2E2E2;border-radius:24px;box-shadow:0 20px 50px rgba(20,33,62,.18);padding:20px 24px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center}
+#hp-cb .hp-cb-copy{flex:1 1 340px;min-width:0}
+#hp-cb h2{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;line-height:1.2;color:#14213E}
+#hp-cb p{margin:6px 0 0;font-size:15px;color:#3A4560}
+#hp-cb p a{color:#9A4A00;font-weight:700;text-decoration:underline}
+#hp-cb .hp-cb-actions{display:flex;flex-wrap:wrap;gap:10px;flex:1 1 260px;justify-content:flex-end}
+#hp-cb button{flex:1 1 110px;min-height:48px;padding:12px 20px;border-radius:999px;border:2px solid #14213E;font:700 16px Roboto,system-ui,sans-serif;cursor:pointer}
+#hp-cb #hp-cb-reject{background:#fff;color:#14213E}
+#hp-cb #hp-cb-accept{background:#14213E;color:#fff}
+#hp-cb button:focus-visible{outline:3px solid #F57E00;outline-offset:2px}
+</style>
+<script>
+(function(){
+  var box = document.getElementById('hp-cb');
+  if (!box || !window.hpConsent) return;
+  function show(){ box.hidden = false; }
+  function hide(){ box.hidden = true; }
+  function clearGaCookies(){
+    var host = location.hostname, parts = host.split('.'), domains = ['', host];
+    if (parts.length > 1) domains.push('.' + parts.slice(-2).join('.'));
+    document.cookie.split(';').forEach(function(c){
+      var name = c.split('=')[0].trim();
+      if (name.indexOf('_ga') === 0 || name === '_gid') {
+        domains.forEach(function(d){
+          document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (d ? '; domain=' + d : '');
+        });
+      }
+    });
+  }
+  document.getElementById('hp-cb-accept').addEventListener('click', function(){
+    hpConsent.save('granted'); hpConsent.loadGA(); hide();
+  });
+  document.getElementById('hp-cb-reject').addEventListener('click', function(){
+    var wasOn = hpConsent.read() === 'granted';
+    hpConsent.save('denied'); clearGaCookies(); hide();
+    if (wasOn) location.reload();
+  });
+  var link = document.getElementById('hp-cookie-settings');
+  if (link) link.addEventListener('click', function(e){ e.preventDefault(); show(); document.getElementById('hp-cb-reject').focus(); });
+  if (hpConsent.read() === null) show();
 })();
 </script>
 </body>
