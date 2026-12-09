@@ -1,71 +1,1431 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://hoiplofje.nl/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/about/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/about/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/about/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/about/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/about/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/about/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/about/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/about/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/about/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/about/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/about/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/about/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/about/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/about/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/about/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/about/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/about/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/about/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/about/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/about/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/about/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/about/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/about/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/about/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/about/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/about/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/about/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/about/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/faq/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/faq/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/faq/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/faq/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/faq/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/faq/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/faq/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/faq/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/faq/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/faq/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/faq/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/faq/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/faq/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/faq/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/privacy/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/privacy/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/privacy/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/privacy/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/privacy/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/privacy/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/privacy/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/privacy/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/features/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/features/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/features/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/features/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/features/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/features/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/features/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/features/dutch-lessons/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-lessons/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/features/dutch-lessons/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-lessons/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/features/dutch-lessons/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-lessons/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/features/dutch-lessons/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-lessons/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/features/dutch-lessons/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-lessons/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/features/dutch-lessons/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-lessons/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/features/dutch-lessons/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-lessons/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/features/dutch-grammar/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-grammar/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/features/dutch-grammar/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-grammar/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/features/dutch-grammar/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-grammar/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/features/dutch-grammar/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-grammar/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/features/dutch-grammar/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-grammar/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/features/dutch-grammar/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-grammar/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/features/dutch-grammar/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-grammar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-grammar/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/features/ai-dutch-tutor/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/features/ai-dutch-tutor/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/features/ai-dutch-tutor/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/features/ai-dutch-tutor/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/features/ai-dutch-tutor/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/features/ai-dutch-tutor/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/features/ai-dutch-tutor/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/ai-dutch-tutor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/ai-dutch-tutor/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/features/dutch-level-test/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-level-test/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/features/dutch-level-test/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-level-test/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/features/dutch-level-test/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-level-test/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/features/dutch-level-test/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-level-test/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/features/dutch-level-test/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-level-test/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/features/dutch-level-test/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-level-test/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/features/dutch-level-test/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-level-test/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-level-test/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/features/dutch-reading-practice/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/features/dutch-reading-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/features/dutch-reading-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/features/dutch-reading-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/features/dutch-reading-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/features/dutch-reading-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/features/dutch-reading-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-reading-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-reading-practice/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/features/dutch-listening-practice/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/features/dutch-listening-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/features/dutch-listening-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/features/dutch-listening-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/features/dutch-listening-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/features/dutch-listening-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/features/dutch-listening-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-listening-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-listening-practice/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/features/dutch-writing-practice/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/features/dutch-writing-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/features/dutch-writing-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/features/dutch-writing-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/features/dutch-writing-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/features/dutch-writing-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/features/dutch-writing-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-writing-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-writing-practice/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/features/dutch-speaking-practice/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/features/dutch-speaking-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/features/dutch-speaking-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/features/dutch-speaking-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/features/dutch-speaking-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/features/dutch-speaking-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/features/dutch-speaking-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-speaking-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-speaking-practice/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/features/dutch-vocabulary/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/features/dutch-vocabulary/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/features/dutch-vocabulary/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/features/dutch-vocabulary/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/features/dutch-vocabulary/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/features/dutch-vocabulary/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/features/dutch-vocabulary/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/dutch-vocabulary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/dutch-vocabulary/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/inburgering-exam-prep/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/inburgering-exam-prep/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/inburgering-exam-prep/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/inburgering-exam-prep/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/inburgering-exam-prep/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/inburgering-exam-prep/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/inburgering-exam-prep/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/inburgering-exam-prep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/inburgering-exam-prep/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/features/daily-dutch-practice/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/features/daily-dutch-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/features/daily-dutch-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/features/daily-dutch-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/features/daily-dutch-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/features/daily-dutch-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/features/daily-dutch-practice/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/daily-dutch-practice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/daily-dutch-practice/"/>
   </url>
   <url>
     <loc>https://hoiplofje.nl/features/learn-dutch-with-friends/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/es/features/learn-dutch-with-friends/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/tl/features/learn-dutch-with-friends/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/zh/features/learn-dutch-with-friends/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/id/features/learn-dutch-with-friends/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/vi/features/learn-dutch-with-friends/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
+  </url>
+  <url>
+    <loc>https://hoiplofje.nl/ar/features/learn-dutch-with-friends/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hoiplofje.nl/es/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://hoiplofje.nl/tl/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hoiplofje.nl/zh/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hoiplofje.nl/id/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hoiplofje.nl/vi/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hoiplofje.nl/ar/features/learn-dutch-with-friends/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hoiplofje.nl/features/learn-dutch-with-friends/"/>
   </url>
 </urlset>
