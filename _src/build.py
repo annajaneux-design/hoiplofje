@@ -47,6 +47,8 @@ PAGES = {
     'Listening': (None, 'Dutch listening practice with real dialogues | Hoi Plofje', None, 'features'),
     'Writing': (None, 'Dutch writing practice with feedback | Hoi Plofje', None, 'features'),
     'FeaturePage': (None, 'Dutch speaking practice with instant feedback | Hoi Plofje', None, 'features'),
+    'TalkWithPlofje': (None, 'Dutch conversation practice: talk with Plofje | Hoi Plofje',
+                       'Practise speaking Dutch in real conversations with Plofje, your AI coach: live captions, gentle corrections, a transcript and a recap after every call. Free.', 'features'),
     'Vocabulary': (None, 'Learn Dutch vocabulary that sticks | Hoi Plofje', None, 'features'),
     'Inburgering': (None, 'Inburgering exam prep, A2 and B1 | Hoi Plofje', None, 'inburgering'),
     'DailyPlan': (None, 'Daily Dutch practice plan, 5 to 30 minutes | Hoi Plofje', None, 'features'),
