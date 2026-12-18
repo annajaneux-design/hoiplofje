@@ -51,6 +51,8 @@ PAGES = {
                        'Practise speaking Dutch in real conversations with Plofje, your AI coach: live captions, gentle corrections, a transcript and a recap after every call. Free.', 'features'),
     'Vocabulary': (None, 'Learn Dutch vocabulary that sticks | Hoi Plofje', None, 'features'),
     'Inburgering': (None, 'Inburgering exam prep, A2 and B1 | Hoi Plofje', None, 'inburgering'),
+    'InburgeringSpeakingA2': ('/inburgering-exam-prep/speaking-a2/', 'Inburgering speaking exam A2: free practice | Hoi Plofje',
+                              'Practise the A2 Inburgering speaking exam (Spreken) for free: three full practice exams, 16 questions in 35 minutes, with feedback on every answer.', 'inburgering'),
     'InburgeringWritingA2': ('/inburgering-exam-prep/writing-a2/', 'Inburgering writing exam A2: free practice | Hoi Plofje',
                              'Practise the A2 Inburgering writing exam (Schrijven) for free: three full practice exams, 4 tasks in 40 minutes, with feedback on every answer.', 'inburgering'),
     'DailyPlan': (None, 'Daily Dutch practice plan, 5 to 30 minutes | Hoi Plofje', None, 'features'),
