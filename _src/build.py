@@ -102,7 +102,7 @@ def header(active, current_feature=''):
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <nav class="site-nav" aria-label="Main">
-    <a class="brand" href="/"><img src="/assets/img/plofje-logo.webp" width="40" height="40" alt="">Hoi Plofje</a>
+    <a class="brand" href="/"><img src="/assets/img/hoi-plofje-logo.webp" width="40" height="40" alt="">Hoi Plofje</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>Menu</button>
     <div class="menu" id="site-menu">
       {link('learn', 'Learn', FEATURE_BY_PAGE['Lessons']['url'])}
@@ -423,8 +423,9 @@ def convert(key):
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{SITE}/og-image.png">
-<link rel="icon" type="image/png" href="/logo.png">
-<link rel="apple-touch-icon" href="/logo.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap">
@@ -464,7 +465,8 @@ def not_found():
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Page not found | Hoi Plofje</title>
 <meta name="robots" content="noindex">
-<link rel="icon" type="image/png" href="/logo.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="/assets/css/site.css">
 {CONSENT_HEAD}
