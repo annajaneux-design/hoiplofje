@@ -32,5 +32,11 @@
  "adefae835735434d63bafcd757dcbd3f": "screen-talk-call-mobile",
  "e6aa770f4a097e5420448e1e27a1b49a": "inburgering-writing-a2-screen",
  "1e39ce23681f8c01264ba99c02ae059e": "inburgering-writing-a2-photo",
- "74f39c5909978b5bb97a090eda135743": "inburgering-speaking-a2-photo"
+ "74f39c5909978b5bb97a090eda135743": "inburgering-speaking-a2-photo",
+ "c0ac4000000000000000000000000000": "screen-coach",
+ "c0ac4000000000000000000000000001": "screen-type-word",
+ "c0ac4000000000000000000000000002": "screen-listen-word",
+ "c0ac4000000000000000000000000003": "screen-chat-words",
+ "c0ac4000000000000000000000000004": "screen-noun-pictures",
+ "c0ac4000000000000000000000000005": "screen-word-pack"
 }
