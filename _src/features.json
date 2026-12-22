@@ -151,6 +151,17 @@
    "page": "DailyPlan"
   },
   {
+   "id": "coach",
+   "group": "goals",
+   "url": "/features/ai-dutch-coach/",
+   "name": "Choose your A.I. Coach",
+   "footer": "Your A.I. Coach",
+   "sub": "Plofje, Snuf or Flip",
+   "short": "Pick a sheep, a rabbit or a frog. Your practice gives them energy.",
+   "icon": "M12 12c-2-3-6-3-6-6a3 3 0 0 1 6-1 3 3 0 0 1 6 1c0 3-4 3-6 6zM12 12c-3 2-3 6-6 6a3 3 0 0 1-1-6M12 12c3 2 3 6 6 6a3 3 0 0 0 1-6M12 12v9",
+   "page": "Coach"
+  },
+  {
    "id": "friends",
    "group": "goals",
    "url": "/features/learn-dutch-with-friends/",

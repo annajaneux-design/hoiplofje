@@ -57,6 +57,8 @@ PAGES = {
     'InburgeringWritingA2': ('/inburgering-exam-prep/writing-a2/', 'Inburgering writing exam A2: free practice | Hoi Plofje',
                              'Practise the A2 Inburgering writing exam (Schrijven) for free: three full practice exams, 4 tasks in 40 minutes, with feedback on every answer.', 'inburgering'),
     'DailyPlan': (None, 'Daily Dutch practice plan, 5 to 30 minutes | Hoi Plofje', None, 'features'),
+    'Coach': (None, 'Your AI Dutch coach: Plofje, Snuf or Flip | Hoi Plofje',
+              'Choose your AI Dutch coach: Plofje the sheep, Snuf the rabbit or Flip the frog. Your practice keeps them energized and unlocks new looks. Free.', 'features'),
     'Friends': (None, 'Learn Dutch with friends and challenges | Hoi Plofje',
                 "Learn Dutch with friends on Hoi Plofje. Add friends, see each other's streaks and join shared challenges to keep each other motivated.", 'features'),
 }
