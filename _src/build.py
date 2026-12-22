@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, '_src')
 SITE = 'https://hoiplofje.nl'
 APP = 'https://app.hoiplofje.nl'
-FEEDBACK = 'https://forms.gle/RcMzjmdaLTMqRgCD9'
+FEEDBACK = 'https://docs.google.com/forms/d/e/1FAIpQLSfWQ3hTNN9Y7bpJC9oukweNhsoHPmU4WO62jA1lCH8ZFBlzow/viewform'
 GA_ID = 'G-8SWTMY1WWH'
 TODAY = datetime.date.today().isoformat()
 
@@ -57,7 +57,8 @@ PAGES = {
     'InburgeringWritingA2': ('/inburgering-exam-prep/writing-a2/', 'Inburgering writing exam A2: free practice | Hoi Plofje',
                              'Practise the A2 Inburgering writing exam (Schrijven) for free: three full practice exams, 4 tasks in 40 minutes, with feedback on every answer.', 'inburgering'),
     'DailyPlan': (None, 'Daily Dutch practice plan, 5 to 30 minutes | Hoi Plofje', None, 'features'),
-    'Friends': (None, 'Learn Dutch with friends and challenges | Hoi Plofje', None, 'features'),
+    'Friends': (None, 'Learn Dutch with friends and challenges | Hoi Plofje',
+                "Learn Dutch with friends on Hoi Plofje. Add friends, see each other's streaks and join shared challenges to keep each other motivated.", 'features'),
 }
 FEATURE_BY_PAGE = {f['page']: f for f in FEATURES}
 URLS = {}
