@@ -39,5 +39,11 @@
  "c0ac4000000000000000000000000003": "screen-chat-words",
  "c0ac4000000000000000000000000004": "screen-noun-pictures",
  "c0ac4000000000000000000000000005": "screen-word-pack",
- "c0ac4000000000000000000000000007": "screen-coach-energy"
+ "c0ac4000000000000000000000000007": "screen-coach-energy",
+ "c0ac5000000000000000000000000001": "speaking-a2-part2-washing-machine",
+ "c0ac5000000000000000000000000002": "speaking-a2-part3-beach",
+ "c0ac5000000000000000000000000003": "speaking-a2-part3-forest",
+ "c0ac5000000000000000000000000004": "speaking-a2-part4-karim-wakes-up-late",
+ "c0ac5000000000000000000000000005": "speaking-a2-part4-karim-misses-bus",
+ "c0ac5000000000000000000000000006": "speaking-a2-part4-karim-late-at-work"
 }
