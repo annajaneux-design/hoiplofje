@@ -75,3 +75,38 @@ details>summary{cursor:pointer}
   h1{font-size:2.3rem !important}
   h2{font-size:30px !important}
 }
+
+/* Sample exam questions: one column on phones, picture next to question from 900px */
+.sq-list{display:grid;gap:20px;margin-top:32px}
+.sq-card{background:#FFFFFF;border-radius:24px;padding:20px;display:grid;gap:20px}
+.sq-media,.sq-body{min-width:0}
+.sq-media{display:grid;gap:12px;align-items:start}
+.sq-two .sq-media{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sq-pic,.sq-video{display:block;width:100%;height:auto;border-radius:16px}
+.sq-video{aspect-ratio:16/9;background:#14213E}
+.sq-step{position:relative}
+.sq-num{position:absolute;left:10px;top:10px;width:32px;height:32px;border-radius:50%;background:#14213E;color:#FFFFFF;font-weight:700;display:flex;align-items:center;justify-content:center}
+.sq-answer{margin-top:20px}
+.sq-answer>summary{list-style:none;display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 24px;border:2px solid #14213E;border-radius:999px;font-weight:700;font-size:16px}
+.sq-answer>summary::-webkit-details-marker{display:none}
+.sq-answer>summary::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2.4px 2.4px 0;transform:translateY(-2px) rotate(45deg)}
+.sq-answer[open]>summary::after{transform:translateY(2px) rotate(225deg)}
+.sq-help+.sq-answer{margin-top:12px}
+.sq-help>summary{border-color:#FDE8D0;background:#FDE8D0;color:#9A4A00}
+.sq-templates{list-style:none;margin:12px 0 0;padding:4px 18px;border:1px solid #E2E2E2;border-radius:16px}
+.sq-templates li{padding:12px 0}
+.sq-templates li+li{border-top:1px solid #E2E2E2}
+.sq-templates strong{display:block;font-size:18px}
+.sq-templates span{display:block;color:#5A6478;font-size:15px}
+.sq-reveal{background:#FDE8D0;border-radius:16px;padding:16px 18px;margin-top:12px}
+.sq-reveal p{color:#3A4560 !important}
+.sq-cta{display:block;text-align:center;background:#F57E00;color:#FFFFFF;padding:15px 26px;border-radius:999px;font-weight:700;font-size:16px;margin-top:28px}
+@media (min-width:640px){
+  .sq-card{padding:28px}
+  .sq-three .sq-media{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .sq-answer>summary{display:inline-flex}
+  .sq-cta{display:inline-block}
+}
+@media (min-width:900px){
+  .sq-card:not(.sq-three){grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;align-items:start}
+}
