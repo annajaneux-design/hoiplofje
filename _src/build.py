@@ -29,8 +29,8 @@ IMAGES = json.load(open(os.path.join(SRC, 'images.json'), encoding='utf-8'))  # 
 
 # page key (canvas file name) -> url, title, description, header item
 PAGES = {
-    'Home': ('/', 'Learn Dutch for free with your own AI coach | Hoi Plofje',
-             'Free Dutch lessons for expats in the Netherlands, A0 to B1. Practise grammar, reading, listening, writing and speaking with Plofje, your AI coach.', 'home'),
+    'Home': ('/', 'Learn Dutch Free with an AI Coach | Hoi Plofje',
+             'Free Dutch lessons for expats, from first words to B1. Practise speaking, listening and grammar in 5 minutes a day. No card needed.', 'home'),
     'About': ('/about/', 'About Hoi Plofje: a free Dutch coach for expats',
               "Why Hoi Plofje exists: free Dutch lessons and practice for expats in the Netherlands who can't easily get to a classroom, from A0 to B1.", 'about'),
     'Faq': ('/faq/', 'FAQ: cost, levels and the Inburgering exam | Hoi Plofje',
@@ -42,11 +42,13 @@ PAGES = {
     'Lessons': (None, 'Free Dutch lessons from A0 to B1 | Hoi Plofje', None, 'learn'),
     'Grammar': (None, 'Dutch grammar explained simply, A0 to B1 | Hoi Plofje', None, 'features'),
     'AskPlofje': (None, 'AI Dutch tutor for your grammar questions | Hoi Plofje', None, 'features'),
-    'LevelTest': (None, 'Free Dutch level test, A0 to B1 | Hoi Plofje', None, 'features'),
+    'LevelTest': (None, 'Free Dutch Level Test, A0 to B1 (15 min) | Hoi Plofje',
+                  'Find your Dutch level with 15 short questions across five skills. Free, in about 10 to 15 minutes.', 'features'),
     'Reading': (None, 'Dutch reading practice at your level | Hoi Plofje', None, 'features'),
     'Listening': (None, 'Dutch listening practice with real dialogues | Hoi Plofje', None, 'features'),
     'Writing': (None, 'Dutch writing practice with feedback | Hoi Plofje', None, 'features'),
-    'FeaturePage': (None, 'Dutch speaking practice with instant feedback | Hoi Plofje', None, 'features'),
+    'FeaturePage': (None, 'Free Dutch Speaking Practice with AI | Hoi Plofje',
+                    'Practise speaking Dutch out loud and get feedback in seconds. Free, for A0 to B1, with no classroom nerves.', 'features'),
     'TalkWithPlofje': (None, 'Dutch conversation practice: talk with Plofje | Hoi Plofje',
                        'Practise speaking Dutch in real conversations with Plofje, your AI coach: live captions, gentle corrections, a transcript and a recap after every call. Free.', 'features'),
     'Vocabulary': (None, 'Learn Dutch vocabulary that sticks | Hoi Plofje', None, 'features'),
