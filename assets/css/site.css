@@ -110,3 +110,16 @@ details>summary{cursor:pointer}
 @media (min-width:900px){
   .sq-card:not(.sq-three){grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;align-items:start}
 }
+
+/* Trustpilot review button */
+.tp-card{max-width:860px;margin:0 auto;border:1px solid #E2E2E2;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:20px}
+.tp-card h2{font-size:24px;font-weight:700;line-height:1.15}
+.tp-card p{color:#5A6478;font-size:17px;margin-top:8px}
+.tp-card .trustpilot-widget{width:100%;min-height:52px}
+.tp-card .trustpilot-widget>a{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border:2px solid #14213E;border-radius:999px;font-weight:700;font-size:16px;text-align:center}
+@media (min-width:760px){
+  .tp-card{flex-direction:row;align-items:center;gap:32px;padding:32px}
+  .tp-card .tp-copy{flex:1;min-width:0}
+  .tp-card h2{font-size:28px}
+  .tp-card .trustpilot-widget{width:300px;flex:none}
+}

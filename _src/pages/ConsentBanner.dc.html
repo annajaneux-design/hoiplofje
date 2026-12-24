@@ -19,7 +19,7 @@ a{color:inherit}
     <img src="/_blob/fd3e0cfc017573aae4ec04ac0b10d940" alt="" style="width:64px;flex:none">
     <div style="flex:1 1 340px;min-width:0">
       <h2 id="cb-title" style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;line-height:1.2">Cookies? Only if you say yes.</h2>
-      <p id="cb-text" style="margin:6px 0 0;font-size:15px;color:#3A4560">We'd like to use Google Analytics to see which pages help people most. It sets cookies, so it only switches on if you accept. <a href="Privacy.dc.html" style="color:#9A4A00;font-weight:700">Privacy policy</a></p>
+      <p id="cb-text" style="margin:6px 0 0;font-size:15px;color:#3A4560">We'd like to use Google Analytics to see which pages help people most, and show Trustpilot's review button. Both can set cookies, so they only switch on if you accept. <a href="Privacy.dc.html" style="color:#9A4A00;font-weight:700">Privacy policy</a></p>
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:10px;flex:1 1 280px;justify-content:flex-end">
       <button type="button" onClick="{{reject}}" style="flex:1 1 120px;min-height:48px;padding:12px 20px;border-radius:999px;border:2px solid #14213E;background:#FFFFFF;color:#14213E;font:700 16px Roboto,sans-serif;cursor:pointer">Reject</button>
@@ -37,7 +37,7 @@ class Component extends DCLogic {
     const choice = this.state?.choice ?? '';
     return {
       chosen: !!choice,
-      chosenText: choice === 'accept' ? 'Thanks! Analytics is on.' : 'No problem. Analytics stays off.',
+      chosenText: choice === 'accept' ? 'Thanks! Analytics and the Trustpilot button are on.' : 'No problem. They stay off.',
       accept: () => this.setState({ choice: 'accept' }),
       reject: () => this.setState({ choice: 'reject' })
     };

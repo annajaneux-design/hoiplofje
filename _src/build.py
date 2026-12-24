@@ -20,6 +20,7 @@ SITE = 'https://hoiplofje.nl'
 APP = 'https://app.hoiplofje.nl'
 FEEDBACK = 'https://docs.google.com/forms/d/e/1FAIpQLSfWQ3hTNN9Y7bpJC9oukweNhsoHPmU4WO62jA1lCH8ZFBlzow/viewform'
 GA_ID = 'G-8SWTMY1WWH'
+TRUSTPILOT = 'https://www.trustpilot.com/review/hoiplofje.nl'
 TODAY = datetime.date.today().isoformat()
 
 DATA = json.load(open(os.path.join(SRC, 'features.json'), encoding='utf-8'))
@@ -164,6 +165,20 @@ def cta_band(heading):
 </section>'''
 
 
+def trustpilot():
+    # Trustpilot's free Review Collector. Everyone gets the link; site.js swaps in the
+    # widget only for visitors who accepted it in the cookie banner.
+    return f'''<section style="padding:0 24px 88px">
+  <div class="tp-card">
+    <div class="tp-copy">
+      <h2>Already learning with Hoi Plofje?</h2>
+      <p>Tell others what you think, good or bad. Your honest review helps other expats choose.</p>
+    </div>
+    <div class="trustpilot-widget" data-locale="en-US" data-template-id="56278e9abfbbba0bdcd568bc" data-businessunit-id="6b2d2cf846fbc1aa00a15785" data-style-height="52px" data-style-width="100%"><a href="{TRUSTPILOT}" target="_blank" rel="noopener">Review us on Trustpilot</a></div>
+  </div>
+</section>'''
+
+
 def card(f, style_variant):
     if style_variant == 'grouped':
         return (f'<a href="{f["url"]}" style="border:1px solid #E2E2E2;background:#FFFFFF;border-radius:20px;padding:22px;display:block">'
@@ -224,8 +239,12 @@ CONSENT_HEAD = '''<script>
       var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
       document.head.appendChild(s); gtag('js', new Date()); gtag('config', GA_ID);
     }
-    window.hpConsent = { read: readChoice, loadGA: loadGA,
-      save: function(v){ try { localStorage.setItem('hp_consent', JSON.stringify({v: v, t: Date.now()})); } catch (e) {} } };
+    // tp: the visitor said yes to a banner that names Trustpilot. Choices made before that cover Google Analytics only.
+    function trustpilotOk(){
+      try { return readChoice() === 'granted' && JSON.parse(localStorage.getItem('hp_consent')).tp === 1; } catch (e) { return false; }
+    }
+    window.hpConsent = { read: readChoice, loadGA: loadGA, trustpilotOk: trustpilotOk,
+      save: function(v){ try { localStorage.setItem('hp_consent', JSON.stringify({v: v, t: Date.now(), tp: 1})); } catch (e) {} } };
     if (readChoice() === 'granted') loadGA();
   })();
 </script>''' % GA_ID
@@ -235,7 +254,7 @@ CONSENT_BANNER = '''<div id="hp-cb" role="dialog" aria-modal="false" aria-labell
     <img src="/assets/img/plofje-peek.webp" width="486" height="720" alt="" class="hp-cb-pic">
     <div class="hp-cb-copy">
       <h2 id="hp-cb-title">Cookies? Only if you say yes.</h2>
-      <p id="hp-cb-text">We'd like to use Google Analytics to see which pages help people most. It sets cookies, so it only switches on if you accept. <a href="/privacy/#cookies">Privacy policy</a></p>
+      <p id="hp-cb-text">We'd like to use Google Analytics to see which pages help people most, and show Trustpilot's review button. Both can set cookies, so they only switch on if you accept. <a href="/privacy/#cookies">Privacy policy</a></p>
     </div>
     <div class="hp-cb-actions">
       <button type="button" id="hp-cb-reject">Reject</button>
@@ -274,7 +293,7 @@ CONSENT_BANNER = '''<div id="hp-cb" role="dialog" aria-modal="false" aria-labell
       });
     });
   }
-  document.getElementById('hp-cb-accept').addEventListener('click', function(){ hpConsent.save('granted'); hpConsent.loadGA(); hide(); });
+  document.getElementById('hp-cb-accept').addEventListener('click', function(){ hpConsent.save('granted'); hpConsent.loadGA(); document.dispatchEvent(new Event('hp-consent-granted')); hide(); });
   document.getElementById('hp-cb-reject').addEventListener('click', function(){
     var wasOn = hpConsent.read() === 'granted';
     hpConsent.save('denied'); clearGaCookies(); hide();
@@ -342,6 +361,8 @@ def convert(key):
             return footer()
         if name == 'CtaBand':
             return cta_band(a.get('heading', 'Start learning Dutch today.'))
+        if name == 'TrustpilotReview':
+            return trustpilot()
         if name == 'FeatureList':
             return feature_list(a)
         raise SystemExit(f'{key}: unknown component {name}')

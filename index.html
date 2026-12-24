@@ -46,8 +46,12 @@
       var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
       document.head.appendChild(s); gtag('js', new Date()); gtag('config', GA_ID);
     }
-    window.hpConsent = { read: readChoice, loadGA: loadGA,
-      save: function(v){ try { localStorage.setItem('hp_consent', JSON.stringify({v: v, t: Date.now()})); } catch (e) {} } };
+    // tp: the visitor said yes to a banner that names Trustpilot. Choices made before that cover Google Analytics only.
+    function trustpilotOk(){
+      try { return readChoice() === 'granted' && JSON.parse(localStorage.getItem('hp_consent')).tp === 1; } catch (e) { return false; }
+    }
+    window.hpConsent = { read: readChoice, loadGA: loadGA, trustpilotOk: trustpilotOk,
+      save: function(v){ try { localStorage.setItem('hp_consent', JSON.stringify({v: v, t: Date.now(), tp: 1})); } catch (e) {} } };
     if (readChoice() === 'granted') loadGA();
   })();
 </script>
@@ -219,6 +223,15 @@
       </div>
     </section>
 
+    <section style="padding:0 24px 88px">
+  <div class="tp-card">
+    <div class="tp-copy">
+      <h2>Already learning with Hoi Plofje?</h2>
+      <p>Tell others what you think, good or bad. Your honest review helps other expats choose.</p>
+    </div>
+    <div class="trustpilot-widget" data-locale="en-US" data-template-id="56278e9abfbbba0bdcd568bc" data-businessunit-id="6b2d2cf846fbc1aa00a15785" data-style-height="52px" data-style-width="100%"><a href="https://www.trustpilot.com/review/hoiplofje.nl" target="_blank" rel="noopener">Review us on Trustpilot</a></div>
+  </div>
+</section>
     <section style="padding:0 24px 80px;font-family:Roboto,system-ui,sans-serif;color:#14213E;line-height:1.5">
   <div style="max-width:1200px;margin:0 auto;background:#14213E;color:#FFFFFF;border-radius:32px;padding:40px 48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center">
     <img src="/assets/img/plofje-celebration.webp" width="634" height="720" loading="lazy" decoding="async" alt="Plofje celebrating with a trophy" style="width:140px">
@@ -250,7 +263,7 @@
     <img src="/assets/img/plofje-peek.webp" width="486" height="720" alt="" class="hp-cb-pic">
     <div class="hp-cb-copy">
       <h2 id="hp-cb-title">Cookies? Only if you say yes.</h2>
-      <p id="hp-cb-text">We'd like to use Google Analytics to see which pages help people most. It sets cookies, so it only switches on if you accept. <a href="/privacy/#cookies">Privacy policy</a></p>
+      <p id="hp-cb-text">We'd like to use Google Analytics to see which pages help people most, and show Trustpilot's review button. Both can set cookies, so they only switch on if you accept. <a href="/privacy/#cookies">Privacy policy</a></p>
     </div>
     <div class="hp-cb-actions">
       <button type="button" id="hp-cb-reject">Reject</button>
@@ -289,7 +302,7 @@
       });
     });
   }
-  document.getElementById('hp-cb-accept').addEventListener('click', function(){ hpConsent.save('granted'); hpConsent.loadGA(); hide(); });
+  document.getElementById('hp-cb-accept').addEventListener('click', function(){ hpConsent.save('granted'); hpConsent.loadGA(); document.dispatchEvent(new Event('hp-consent-granted')); hide(); });
   document.getElementById('hp-cb-reject').addEventListener('click', function(){
     var wasOn = hpConsent.read() === 'granted';
     hpConsent.save('denied'); clearGaCookies(); hide();

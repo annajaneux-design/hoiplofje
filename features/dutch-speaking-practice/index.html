@@ -46,8 +46,12 @@
       var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
       document.head.appendChild(s); gtag('js', new Date()); gtag('config', GA_ID);
     }
-    window.hpConsent = { read: readChoice, loadGA: loadGA,
-      save: function(v){ try { localStorage.setItem('hp_consent', JSON.stringify({v: v, t: Date.now()})); } catch (e) {} } };
+    // tp: the visitor said yes to a banner that names Trustpilot. Choices made before that cover Google Analytics only.
+    function trustpilotOk(){
+      try { return readChoice() === 'granted' && JSON.parse(localStorage.getItem('hp_consent')).tp === 1; } catch (e) { return false; }
+    }
+    window.hpConsent = { read: readChoice, loadGA: loadGA, trustpilotOk: trustpilotOk,
+      save: function(v){ try { localStorage.setItem('hp_consent', JSON.stringify({v: v, t: Date.now(), tp: 1})); } catch (e) {} } };
     if (readChoice() === 'granted') loadGA();
   })();
 </script>
@@ -182,7 +186,7 @@
     <img src="/assets/img/plofje-peek.webp" width="486" height="720" alt="" class="hp-cb-pic">
     <div class="hp-cb-copy">
       <h2 id="hp-cb-title">Cookies? Only if you say yes.</h2>
-      <p id="hp-cb-text">We'd like to use Google Analytics to see which pages help people most. It sets cookies, so it only switches on if you accept. <a href="/privacy/#cookies">Privacy policy</a></p>
+      <p id="hp-cb-text">We'd like to use Google Analytics to see which pages help people most, and show Trustpilot's review button. Both can set cookies, so they only switch on if you accept. <a href="/privacy/#cookies">Privacy policy</a></p>
     </div>
     <div class="hp-cb-actions">
       <button type="button" id="hp-cb-reject">Reject</button>
@@ -221,7 +225,7 @@
       });
     });
   }
-  document.getElementById('hp-cb-accept').addEventListener('click', function(){ hpConsent.save('granted'); hpConsent.loadGA(); hide(); });
+  document.getElementById('hp-cb-accept').addEventListener('click', function(){ hpConsent.save('granted'); hpConsent.loadGA(); document.dispatchEvent(new Event('hp-consent-granted')); hide(); });
   document.getElementById('hp-cb-reject').addEventListener('click', function(){
     var wasOn = hpConsent.read() === 'granted';
     hpConsent.save('denied'); clearGaCookies(); hide();

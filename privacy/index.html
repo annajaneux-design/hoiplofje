@@ -46,8 +46,12 @@
       var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
       document.head.appendChild(s); gtag('js', new Date()); gtag('config', GA_ID);
     }
-    window.hpConsent = { read: readChoice, loadGA: loadGA,
-      save: function(v){ try { localStorage.setItem('hp_consent', JSON.stringify({v: v, t: Date.now()})); } catch (e) {} } };
+    // tp: the visitor said yes to a banner that names Trustpilot. Choices made before that cover Google Analytics only.
+    function trustpilotOk(){
+      try { return readChoice() === 'granted' && JSON.parse(localStorage.getItem('hp_consent')).tp === 1; } catch (e) { return false; }
+    }
+    window.hpConsent = { read: readChoice, loadGA: loadGA, trustpilotOk: trustpilotOk,
+      save: function(v){ try { localStorage.setItem('hp_consent', JSON.stringify({v: v, t: Date.now(), tp: 1})); } catch (e) {} } };
     if (readChoice() === 'granted') loadGA();
   })();
 </script>
@@ -164,6 +168,7 @@
               <tr><td>Watch session recordings to understand where people get stuck</td><td>Your consent, given in the cookie banner. You can withdraw it at any time.</td></tr>
               <tr><td>Improve lessons and exercises, using combined statistics where possible</td><td>Our legitimate interest in making the app better</td></tr>
               <tr><td>Measure visits to our website and app with Google Analytics</td><td>Your consent, given in the cookie banner. You can withdraw it at any time.</td></tr>
+              <tr><td>Show the Trustpilot review button on our website</td><td>Your consent, given in the cookie banner. You can withdraw it at any time.</td></tr>
               <tr><td>Meet legal obligations</td><td>Legal obligation</td></tr>
             </tbody>
           </table>
@@ -177,6 +182,7 @@
           <p>We never sell your personal data. We share it only with:</p>
           <ul>
             <li><strong>Service providers that run the app for us:</strong> hosting, database, file storage (including your voice recordings), sign-in and session recordings (Base44), AI model and speech-to-text providers for the coach and feedback, our email provider, and Google Analytics for our website and app (only if you accept analytics cookies). They may only use your data to provide their service to us, under a data processing agreement.</li>
+            <li><strong>Trustpilot:</strong> if you accept cookies on our website, the review button on our homepage loads from Trustpilot, which then receives technical data such as your IP address and browser type. If you write a review there, Trustpilot handles it under its own <a href="https://legal.trustpilot.com/for-reviewers/end-user-privacy-terms" target="_blank" rel="noopener">privacy policy</a>.</li>
             <li><strong>App stores:</strong> if you use our Android or iOS app, Google and Apple process some data under their own privacy policies.</li>
             <li><strong>Your friends in the app:</strong> people you add as friends can see your username, first name and avatar, whether you're online or when you last used the app, up to 3 things you practised in the last 14 days, and the challenges you joined with your progress. If you share a weekly goal with a friend, that friend also sees how many activities you finish for it. If you send a friend a challenge, or play one they sent you, that friend sees your score. They also see your AI coach and its look. They see your coach's energy and klavertjes too, unless you turn that off on the <strong>Friends</strong> page. They can't see your chats with your coach, your written answers or your recordings.</li>
             <li><strong>Other learners in the app:</strong> learners can find you by your first name or username. We may also recommend you to other learners, starting with those who have interests, topics or goals in common with you. In search results, recommendations and friend requests we show your username, first name and avatar. In recommendations we also show how many things you have in common. If you join a challenge, everyone in that challenge can see your username, avatar and progress.</li>
@@ -241,6 +247,7 @@
           <h3>On this website (hoiplofje.nl)</h3>
           <div class="new">
             <p style="margin:0 0 10px">We'd like to use <strong>Google Analytics</strong> to count visits and see which pages help people most. Google Analytics sets cookies, so we only switch it on if you choose "Accept" in our cookie banner. If you choose "Reject", or don't choose, no analytics cookies are set.</p>
+            <p style="margin:0 0 10px">Our homepage has a <strong>Trustpilot</strong> review button. It loads from Trustpilot and can set cookies, so we only load it if you choose "Accept". Otherwise you see a plain link to our Trustpilot page.</p>
             <p style="margin:0">Your choice is saved in your browser's local storage so we don't ask on every page. You can change it anytime with <strong>Cookie settings</strong> in the footer of every page. We ask again every 12 months.</p>
           </div>
           <p>We don't use advertising or cross-site tracking cookies anywhere.</p>
@@ -280,7 +287,7 @@
     <img src="/assets/img/plofje-peek.webp" width="486" height="720" alt="" class="hp-cb-pic">
     <div class="hp-cb-copy">
       <h2 id="hp-cb-title">Cookies? Only if you say yes.</h2>
-      <p id="hp-cb-text">We'd like to use Google Analytics to see which pages help people most. It sets cookies, so it only switches on if you accept. <a href="/privacy/#cookies">Privacy policy</a></p>
+      <p id="hp-cb-text">We'd like to use Google Analytics to see which pages help people most, and show Trustpilot's review button. Both can set cookies, so they only switch on if you accept. <a href="/privacy/#cookies">Privacy policy</a></p>
     </div>
     <div class="hp-cb-actions">
       <button type="button" id="hp-cb-reject">Reject</button>
@@ -319,7 +326,7 @@
       });
     });
   }
-  document.getElementById('hp-cb-accept').addEventListener('click', function(){ hpConsent.save('granted'); hpConsent.loadGA(); hide(); });
+  document.getElementById('hp-cb-accept').addEventListener('click', function(){ hpConsent.save('granted'); hpConsent.loadGA(); document.dispatchEvent(new Event('hp-consent-granted')); hide(); });
   document.getElementById('hp-cb-reject').addEventListener('click', function(){
     var wasOn = hpConsent.read() === 'granted';
     hpConsent.save('denied'); clearGaCookies(); hide();
