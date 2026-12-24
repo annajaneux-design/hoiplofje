@@ -368,6 +368,12 @@ def convert(key):
         load = 'fetchpriority="high"' if count[0] == 1 else ('' if count[0] == 2 else 'loading="lazy" decoding="async"')
         return f'<img src="/assets/img/{name}" width="{w}" height="{h}" {load}'.rstrip()
     body = re.sub(r'<img src="/_blob/([a-f0-9]+)"', image, body)
+    # a <source> with a close-up for phones: same images, with their own size
+    def phone_source(m):
+        name = IMAGES[m.group(1)] + '.webp'
+        w, h = img_size(name)
+        return f'srcset="/assets/img/{name}" width="{w}" height="{h}"'
+    body = re.sub(r'srcset="/_blob/([a-f0-9]+)"', phone_source, body)
     # an image sized only by its height keeps its shape
     body = re.sub(r'(<img [^>]*style="(?![^"]*\bwidth:)[^"]*\bheight:[^"]*)"', r'\1;width:auto"', body)
 
