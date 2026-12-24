@@ -7,6 +7,8 @@ Those files are generated. Don't edit them by hand; edit the sources here and re
 - `features.json` — the one list of features (name, one-liner, icon, URL). It fills the menu,
   the footer, the features page, the home grid and every "Keep going" block.
 - `images.json` — maps canvas image ids to the files in `/assets/img/`
+  A wide screenshot is unreadable on a phone: give it a close-up with
+  `<picture><source media="(max-width:640px)" srcset="/_blob/<id>">...</picture>`
 - `build.py` — turns the above into the finished pages, `404.html` and `sitemap.xml`
 
 Rebuild after any change:
