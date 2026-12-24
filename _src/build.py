@@ -426,7 +426,8 @@ def convert(key):
         items.append((url, strip_tags(re.findall(r'<span aria-current="page"[^>]*>(.*?)</span>', crumb.group(1))[-1])))
         ld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (u, n) in enumerate(items)]})
-    qa = re.findall(r'<summary[^>]*>(.*?)</summary>\s*<p[^>]*>(.*?)</p>', body, re.S)
+    # a question is a <summary> with a <p> right after it; the sample answers (sq-answer) are not FAQ
+    qa = re.findall(r'<summary[^>]*>((?:(?!</summary>).)*)</summary>\s*<p[^>]*>(.*?)</p>', body, re.S)
     if qa and key != 'Home':
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": strip_tags(q), "acceptedAnswer": {"@type": "Answer", "text": strip_tags(a)}} for q, a in qa]})
