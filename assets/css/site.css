@@ -126,8 +126,12 @@ details>summary{cursor:pointer}
 .sq-box::before{content:"";display:inline-block;width:16px;height:16px;border:2px solid #14213E;border-radius:3px;margin-right:10px;vertical-align:-2px}
 .sq-lines i{display:block;height:30px;border-bottom:1px solid #8A93A6}
 .sq-lines+p{margin-top:16px}
-.sq-pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
-.sq-pics svg{display:block;width:100%;height:auto;background:#FDE8D0;border-radius:12px;padding:8px}
+.sq-pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
+.sq-pics img:last-child{grid-column:1/-1}
+@media (min-width:640px){
+  .sq-pics{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .sq-pics img:last-child{grid-column:auto}
+}
 
 /* Trustpilot review button */
 .tp-card{max-width:860px;margin:0 auto;border:1px solid #E2E2E2;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:20px}
