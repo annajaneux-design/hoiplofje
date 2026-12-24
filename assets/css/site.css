@@ -111,6 +111,24 @@ details>summary{cursor:pointer}
   .sq-card:not(.sq-three){grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;align-items:start}
 }
 
+/* Sample writing tasks: the task as it looks on the exam paper */
+.sq-paper{border:1px solid #E2E2E2;border-radius:16px;padding:16px;font-size:16px;overflow-wrap:anywhere}
+.sq-paper h4{margin:0 0 8px;font:700 18px 'Space Grotesk',sans-serif}
+.sq-paper ul,.sq-points{margin:6px 0 0;padding-left:22px}
+.sq-points{color:#5A6478}
+.sq-paper .sq-q{font-weight:700;margin-top:14px}
+.sq-sheet{background:#F5F5F5;border-radius:12px;padding:14px 16px;margin-top:16px}
+.sq-sheet p+p{margin-top:6px}
+.sq-sheet hr{border:0;border-top:1px solid #C9CED8;margin:12px 0}
+.sq-sheet .sq-sheet-title{font-weight:700;font-size:17px;margin-bottom:10px}
+.sq-field{display:flex;align-items:flex-end;gap:10px}
+.sq-field i{flex:1;min-width:48px;border-bottom:1px solid #8A93A6;margin-bottom:5px}
+.sq-box::before{content:"";display:inline-block;width:16px;height:16px;border:2px solid #14213E;border-radius:3px;margin-right:10px;vertical-align:-2px}
+.sq-lines i{display:block;height:30px;border-bottom:1px solid #8A93A6}
+.sq-lines+p{margin-top:16px}
+.sq-pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.sq-pics svg{display:block;width:100%;height:auto;background:#FDE8D0;border-radius:12px;padding:8px}
+
 /* Trustpilot review button */
 .tp-card{max-width:860px;margin:0 auto;border:1px solid #E2E2E2;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:20px}
 .tp-card h2{font-size:24px;font-weight:700;line-height:1.15}
