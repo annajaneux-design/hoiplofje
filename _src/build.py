@@ -64,7 +64,7 @@ PAGES = {
     'Coach': (None, 'Your AI Dutch coach: Plofje, Snuf or Flip | Hoi Plofje',
               'Choose your AI Dutch coach: Plofje the sheep, Snuf the rabbit or Flip the frog. Your practice keeps them energized and unlocks new looks. Free.', 'features'),
     'Friends': (None, 'Learn Dutch with friends and challenges | Hoi Plofje',
-                "Learn Dutch with friends on Hoi Plofje. Add friends, see each other's streaks and join shared challenges to keep each other motivated.", 'features'),
+                "Learn Dutch with friends on Hoi Plofje. Add friends, see what they practised and join shared challenges to keep each other motivated.", 'features'),
 }
 FEATURE_BY_PAGE = {f['page']: f for f in FEATURES}
 URLS = {}
