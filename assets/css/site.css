@@ -56,6 +56,11 @@ summary{list-style-position:outside}
   .btn-cta{margin:18px 0 0;text-align:center;padding:15px 20px;font-size:16px}
 }
 
+/* Dropdown pill: a little more room between the chevron and the rounded edge */
+@media (min-width:1001px){
+  .has-mega>.nav-link{padding-right:18px}
+}
+
 /* Footer */
 .site-footer a:hover{color:#FFFFFF;text-decoration:underline}
 .linklike{background:none;border:0;padding:0;font:inherit;color:#B9C0D4;cursor:pointer;text-align:left}
