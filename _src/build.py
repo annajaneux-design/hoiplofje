@@ -179,6 +179,25 @@ def trustpilot():
 </section>'''
 
 
+def save_word_demo():
+    # A drawing of the app's reading screen: a tapped word, the Save box and the word in the list.
+    # Same wording and behaviour as TappableText in the app. Styles: .sw-* in site.css.
+    return '''<div class="sw-demo" role="img" aria-label="Example from the app: the word vergadering is tapped in a Dutch story, saved as de vergadering, meeting, and added to your vocabulary with a first review tomorrow">
+  <div class="sw-story" aria-hidden="true">
+    <div class="sw-label">Reading</div>
+    <p class="sw-text" lang="nl">Vandaag is mijn eerste werkdag. Om tien uur drinken we koffie. Daarna hebben we een <span class="sw-word">vergadering</span>.</p>
+    <div class="sw-box">
+      <div class="sw-dutch" lang="nl">de vergadering</div>
+      <div class="sw-row"><span class="sw-meaning">meeting</span><span class="sw-save">+ Save</span></div>
+    </div>
+  </div>
+  <div class="sw-saved" aria-hidden="true">
+    <span class="sw-check"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span>
+    <span><strong>Added to your vocabulary</strong><span class="sw-next">First review: tomorrow</span></span>
+  </div>
+</div>'''
+
+
 def card(f, style_variant):
     if style_variant == 'grouped':
         return (f'<a href="{f["url"]}" style="border:1px solid #E2E2E2;background:#FFFFFF;border-radius:20px;padding:22px;display:block">'
@@ -363,6 +382,8 @@ def convert(key):
             return cta_band(a.get('heading', 'Start learning Dutch today.'))
         if name == 'TrustpilotReview':
             return trustpilot()
+        if name == 'SaveWordDemo':
+            return save_word_demo()
         if name == 'FeatureList':
             return feature_list(a)
         raise SystemExit(f'{key}: unknown component {name}')
